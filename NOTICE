@@ -1,0 +1,59 @@
+NOTICE
+
+This project uses the following open source packages:
+
+Vue 3
+  Copyright (c) 2018-present, Yuxi (Evan) You
+  Licensed under the MIT License
+
+Element Plus
+  Copyright (c) 2020-present, Element Plus Team
+  Licensed under the MIT License
+
+Pinia
+  Copyright (c) 2019-2022, Eduardo San Martin Morote
+  Licensed under the MIT License
+
+Vite
+  Copyright (c) 2019-present, Yuxi (Evan) You and Vite contributors
+  Licensed under the MIT License
+
+VueUse
+  Copyright (c) 2020-2022, Anthony Fu
+  Licensed under the MIT License
+
+ECharts
+  Copyright (c) 2017-2022, The Apache Software Foundation
+  Licensed under the Apache License 2.0
+
+Lodash-ES
+  Copyright (c) 2012-2021 The Dojo Foundation
+  Licensed under the MIT License
+
+Zod
+  Copyright (c) 2020 Colin McDonnell
+  Licensed under the MIT License
+
+idb
+  Copyright (c) 2016 Jake Archibald
+  Licensed under the ISC License
+
+dayjs
+  Copyright (c) 2018-present, iamkun
+  Licensed under the MIT License
+
+file-saver
+  Copyright (c) 2016 Eli Grey
+  Licensed under the MIT License
+
+PapaParse
+  Copyright (c) 2015 Matthew Holt
+  Licensed under the MIT License
+
+uuid
+  Copyright (c) 2010-2020 Robert Kieffer and other contributors
+  Licensed under the MIT License
+
+Vitest
+  Copyright (c) 2021-Present Vitest Contributors
+  Licensed under the MIT License
